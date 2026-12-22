@@ -1,0 +1,11 @@
+[project]
+name = "kicad-aider"
+version = "0.1.0"
+description = "AI hardware design assistant plugin for KiCad — chat with local or cloud LLMs, capture screenshots, and operate KiCad with tools."
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "KiCad AIder contributors" }]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://go.kicad.org/pcm/schemas/v2",
+  "name": "KiCad AIder",
+  "description": "AI hardware design assistant inside KiCad: chat with local/cloud LLMs, send screenshots, and operate PCB/schematic with tools.",
+  "description_full": "KiCad AIder adds a chat panel to the KiCad PCB editor. It can talk to local models (Ollama, LM Studio, llama.cpp, vLLM) or OpenAI-compatible/Anthropic endpoints, capture screenshots of the current canvas for vision-capable models, and operate KiCad via structured tools (pcbnew board/footprint/routing/zone operations, kicad-cli DRC/ERC/exports, and S-expression schematic editing). Plan mode reviews generated Python code before execution; Act mode uses tool calling and automatic error correction. Conversation history, skills (/commands), AGENTS.md project instructions and backups are supported.",
+  "identifier": "com.github.kicad-aider.kicad-aider",
+  "type": "plugin",
+  "author": {
+    "name": "KiCad AIder contributors",
+    "contact": {
+      "web": "https://github.com/ghbalf/freecad-ai"
+    }
+  },
+  "maintainer": {
+    "name": "KiCad AIder contributors",
+    "contact": {
+      "web": "https://github.com/ghbalf/freecad-ai"
+    }
+  },
+  "license": "MIT",
+  "resources": {
+    "homepage": "https://github.com/ghbalf/freecad-ai"
+  },
+  "tags": ["ai", "llm", "assistant", "pcb", "schematic", "automation"],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "status": "development",
+      "kicad_version": "9.0",
+      "platforms": ["linux", "windows", "macos"],
+      "runtime": "swig",
+      "download_url": "https://example.invalid/kicad-ai-0.1.0-pcm.zip",
+      "download_sha256": "TODO",
+      "download_size": 0,
+      "install_size": 0
+    },
+    {
+      "version": "0.1.0",
+      "status": "development",
+      "kicad_version": "8.0",
+      "platforms": ["linux", "windows", "macos"],
+      "runtime": "swig",
+      "download_url": "https://example.invalid/kicad-ai-0.1.0-pcm.zip",
+      "download_sha256": "TODO",
+      "download_size": 0,
+      "install_size": 0
+    }
+  ]
+}
