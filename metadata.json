@@ -8,18 +8,18 @@
   "author": {
     "name": "KiCad AIder contributors",
     "contact": {
-      "web": "https://github.com/ghbalf/freecad-ai"
+      "web": "https://github.com/dongqi789192/kicad-AIder"
     }
   },
   "maintainer": {
     "name": "KiCad AIder contributors",
     "contact": {
-      "web": "https://github.com/ghbalf/freecad-ai"
+      "web": "https://github.com/dongqi789192/kicad-AIder"
     }
   },
   "license": "MIT",
   "resources": {
-    "homepage": "https://github.com/ghbalf/freecad-ai"
+    "homepage": "https://github.com/dongqi789192/kicad-AIder"
   },
   "tags": ["ai", "llm", "assistant", "pcb", "schematic", "automation"],
   "versions": [
